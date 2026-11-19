@@ -3,58 +3,45 @@
   Bridgewater State University Academic Catalog (catalog.bridgew.edu)
   Modern Campus / Acalog. catalog id (catoid) = 22 -> 2026-2027 catalog.
 
-  Generated: 2026-07-28. All 21 navoids harvested from the live catalog nav
-  and spot-verified (navoid 3136, Core Curriculum, returns full content).
+  Generated: 2026-07-28 (navigation pages). Updated: 2026-11-19 (program pages added).
 
   ================================================================
-  READ THIS BEFORE LOADING INTO ELEMENT451
+  2026-11-19 UPDATE: PROGRAM PAGES ADDED
   ================================================================
-  The 2026-2027 catalog is currently published as a DRAFT. Its own page states:
+  The July file listed navigation pages only. That left BearBuddy with no page
+  holding the requirements of any single major or minor, and it answered the
+  Marketing BS question with the Marketing Minor's requirements.
 
-    "**THIS IS A DRAFT VERSION. THE 2026-2027 CATALOG WILL BE FINALIZED
-      ON SEPTEMBER 1, 2026.**"
+  This update adds every program page (preview_program.php) linked from the
+  catalog's Academic Programs page (navoid 3181), 330 programs in all:
+  undergraduate majors, concentrations, minors and certificates, and graduate
+  programs. The Graduate Academic Programs page (navoid 3078) adds no programs
+  that are not already on 3181. Each URL carries a comment with the program's
+  exact catalog name, so a major and its same-named minor are easy to tell apart.
 
-  Every page in this catalog carries "**DRAFT**" in its title. If you ingest it
-  now, AskBSU will answer program requirement, tuition and policy questions from
-  a draft that BSU expects to change before September 1. For a student choosing
-  courses, that is a real risk.
-
-  Options, in order of preference:
-  1. Hold this file until after September 1, 2026, then load it. Lowest risk.
-  2. Load it now AND add a knowledge source instructing the bot to state that
-     2026-2027 catalog information is draft until September 1 and to advise
-     students to confirm with their advisor or DegreeWorks. Acceptable if
-     students need Fall 2026 answers before September.
-  3. Re-verify after September 1 regardless. The catoid should stay 22 when the
-     draft is finalized, but confirm, and confirm the navoids too. If BSU
-     publishes the final version as a new catalog rather than promoting the
-     draft, the catoid will change and this file will need regenerating.
+  Checked 2026-11-19: catoid 22 is still the current catalog (2026-2027,
+  selected by default, not archived), and its pages no longer carry the
+  "DRAFT" label described in the July note, so that warning no longer applies.
+  Each program URL was fetched on 2026-11-19 and returned HTTP 200 with a
+  "Program:" page title. Note: the catalog server rate-limits rapid requests
+  (it answers HTTP 202 with an empty page). A crawler that requests all 351
+  pages quickly may get empty pages for some of them, so check the page count
+  after each sync.
 
   ================================================================
   WHY THIS IS NOT A FIND-AND-REPLACE OF THE 25-26 FILE
   ================================================================
-  Acalog identifies catalogs and pages by numeric id, not by year string. The
-  year never appears in the URL. Between the two catalogs:
-
-    catoid  20 -> 22
-    navoids 2600-series -> 3000-series, all different, not offset by a
-            constant, and not in the same order
-
-  A search-and-replace of "25-26" or "20" would have produced a file of URLs
-  that either 404 or silently resolve to the wrong catalog. Every id below was
-  read from the live 2026-2027 nav.
+  Acalog identifies catalogs and pages by numeric id, not by year string.
+  Between the 2025-2026 and 2026-2027 catalogs the catoid changed (20 -> 22)
+  and every navoid and poid changed. Every id below was read from the live
+  2026-2027 catalog. Regenerate the whole list when the 2027-2028 catalog
+  is published.
 
   ================================================================
   ALSO NOTE
   ================================================================
-  The 2025-2026 catalog (catoid=20), which the previous sitemap pointed to, is
-  now labeled "[ARCHIVED CATALOG]" by BSU. If you have that file loaded in
-  Element451, it is feeding the bot an archived catalog. Decide whether to keep
-  it for students still on the 25-26 requirements or retire it.
-
-  Scope: top-level narrative and content pages only, matching the previous
-  file's approach. Individual program and course detail pages are not listed.
-  Use generate-bsu-catalog-sitemap.js to enumerate those.
+  The 2025-2026 catalog (catoid=20) is labeled "[ARCHIVED CATALOG]" by BSU.
+  Do not load it alongside this file.
 -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
@@ -90,6 +77,338 @@
   <url><loc>https://catalog.bridgew.edu/content.php?catoid=22&amp;navoid=3077</loc><lastmod>2026-07-28</lastmod></url><!-- Faculty and Librarians -->
   <url><loc>https://catalog.bridgew.edu/content.php?catoid=22&amp;navoid=3172</loc><lastmod>2026-07-28</lastmod></url><!-- Officers of the University -->
   <url><loc>https://catalog.bridgew.edu/content.php?catoid=22&amp;navoid=3171</loc><lastmod>2026-07-28</lastmod></url><!-- Board of Trustees -->
+
+  <!-- Program pages (2026-11-19): one per program, in the order of the catalog's Academic Programs page -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8603</loc><lastmod>2026-11-19</lastmod></url><!-- Accounting and Finance, Accounting Concentration, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8604</loc><lastmod>2026-11-19</lastmod></url><!-- Accounting and Finance, Finance Concentration, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8602</loc><lastmod>2026-11-19</lastmod></url><!-- Accounting and Finance Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8605</loc><lastmod>2026-11-19</lastmod></url><!-- Actuarial Science Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8921</loc><lastmod>2026-11-19</lastmod></url><!-- Anthropology, Anthropology for Educators Concentration, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8609</loc><lastmod>2026-11-19</lastmod></url><!-- Anthropology, Cultural Anthropology Concentration, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8610</loc><lastmod>2026-11-19</lastmod></url><!-- Anthropology, General Anthropology Concentration, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8611</loc><lastmod>2026-11-19</lastmod></url><!-- Anthropology, Public Archaeology Concentration, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8608</loc><lastmod>2026-11-19</lastmod></url><!-- Anthropology Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8819</loc><lastmod>2026-11-19</lastmod></url><!-- Art History, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8613</loc><lastmod>2026-11-19</lastmod></url><!-- Studio Art, Art Education Concentration, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8615</loc><lastmod>2026-11-19</lastmod></url><!-- Studio Art, Crafts Concentration, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8616</loc><lastmod>2026-11-19</lastmod></url><!-- Studio Art, Fine Arts Concentration, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8617</loc><lastmod>2026-11-19</lastmod></url><!-- Studio Art, Graphic Design Concentration, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8618</loc><lastmod>2026-11-19</lastmod></url><!-- Studio Art, Photography Concentration, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8612</loc><lastmod>2026-11-19</lastmod></url><!-- Art History Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8690</loc><lastmod>2026-11-19</lastmod></url><!-- Graphic Design Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8776</loc><lastmod>2026-11-19</lastmod></url><!-- Studio Art Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8621</loc><lastmod>2026-11-19</lastmod></url><!-- Aviation Science, Aviation Management Concentration, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8622</loc><lastmod>2026-11-19</lastmod></url><!-- Aviation Science, Flight Training Concentration, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8620</loc><lastmod>2026-11-19</lastmod></url><!-- Aviation Science Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8918</loc><lastmod>2026-11-19</lastmod></url><!-- Unmanned Aviation Systems (“Drone”), Undergraduate Certificate -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8788</loc><lastmod>2026-11-19</lastmod></url><!-- Biology, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8936</loc><lastmod>2026-11-19</lastmod></url><!-- Biology, Biomedical Science and Pre-Medicine Concentration, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8935</loc><lastmod>2026-11-19</lastmod></url><!-- Biology, Cellular and Molecular Biology Concentration, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8934</loc><lastmod>2026-11-19</lastmod></url><!-- Biology, Ecology and Evolutionary Biology Concentration, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8781</loc><lastmod>2026-11-19</lastmod></url><!-- Biology, Secondary Education Concentration, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8624</loc><lastmod>2026-11-19</lastmod></url><!-- Biology Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8629</loc><lastmod>2026-11-19</lastmod></url><!-- Chemistry, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8630</loc><lastmod>2026-11-19</lastmod></url><!-- Chemistry, Biochemistry Concentration, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8631</loc><lastmod>2026-11-19</lastmod></url><!-- Chemistry, Environmental Chemistry Concentration, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8632</loc><lastmod>2026-11-19</lastmod></url><!-- Chemistry, Professional Chemistry Concentration, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8623</loc><lastmod>2026-11-19</lastmod></url><!-- Biochemistry Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8628</loc><lastmod>2026-11-19</lastmod></url><!-- Chemistry Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8915</loc><lastmod>2026-11-19</lastmod></url><!-- Childhood Studies, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8829</loc><lastmod>2026-11-19</lastmod></url><!-- Childhood Studies Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8767</loc><lastmod>2026-11-19</lastmod></url><!-- Communication Sciences and Disorders, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8635</loc><lastmod>2026-11-19</lastmod></url><!-- Communication Disorders Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8789</loc><lastmod>2026-11-19</lastmod></url><!-- Communication and Media Studies, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8638</loc><lastmod>2026-11-19</lastmod></url><!-- Film and Video Arts Production, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8637</loc><lastmod>2026-11-19</lastmod></url><!-- Public Relations, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8636</loc><lastmod>2026-11-19</lastmod></url><!-- Communication Studies Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8897</loc><lastmod>2026-11-19</lastmod></url><!-- Digital Media Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8944</loc><lastmod>2026-11-19</lastmod></url><!-- Content Creation, Undergraduate Certificate -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8642</loc><lastmod>2026-11-19</lastmod></url><!-- Computer Science, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8928</loc><lastmod>2026-11-19</lastmod></url><!-- Cybersecurity and Digital Forensics, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8899</loc><lastmod>2026-11-19</lastmod></url><!-- Computer Engineering Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8641</loc><lastmod>2026-11-19</lastmod></url><!-- Computer Science Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8890</loc><lastmod>2026-11-19</lastmod></url><!-- Cybersecurity and Digital Forensics Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8654</loc><lastmod>2026-11-19</lastmod></url><!-- Criminal Justice, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8927</loc><lastmod>2026-11-19</lastmod></url><!-- Criminal Justice, Racial and Social Justice Concentration, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8657</loc><lastmod>2026-11-19</lastmod></url><!-- Criminal Justice, Victimology Concentration, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8926</loc><lastmod>2026-11-19</lastmod></url><!-- Criminal Justice, Youth and Juvenile Justice Concentration, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8652</loc><lastmod>2026-11-19</lastmod></url><!-- Criminal Justice Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8835</loc><lastmod>2026-11-19</lastmod></url><!-- Dance, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8920</loc><lastmod>2026-11-19</lastmod></url><!-- Dance, Dance Education for Educators Concentration, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8658</loc><lastmod>2026-11-19</lastmod></url><!-- Dance Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8661</loc><lastmod>2026-11-19</lastmod></url><!-- Early Childhood Education, BSE -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8913</loc><lastmod>2026-11-19</lastmod></url><!-- Early Childhood Education, Literacy Teacher Professionals Concentration, BSE -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8930</loc><lastmod>2026-11-19</lastmod></url><!-- Early Educator Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8669</loc><lastmod>2026-11-19</lastmod></url><!-- Economics, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8668</loc><lastmod>2026-11-19</lastmod></url><!-- Economics Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8675</loc><lastmod>2026-11-19</lastmod></url><!-- Elementary Education, BSE -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8914</loc><lastmod>2026-11-19</lastmod></url><!-- Elementary Education, Literacy Teacher Professionals Concentration, BSE -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8676</loc><lastmod>2026-11-19</lastmod></url><!-- Elementary Education, Special Education Concentration, BSE -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8885</loc><lastmod>2026-11-19</lastmod></url><!-- English, Creative Writing and Literature Concentration, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8678</loc><lastmod>2026-11-19</lastmod></url><!-- English, English Education Concentration, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8677</loc><lastmod>2026-11-19</lastmod></url><!-- English, Literature Concentration, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8681</loc><lastmod>2026-11-19</lastmod></url><!-- English, Rhetoric and Writing Studies Concentration, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8821</loc><lastmod>2026-11-19</lastmod></url><!-- English Literature and Literary Studies Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8825</loc><lastmod>2026-11-19</lastmod></url><!-- Writing and Writing Studies Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8724</loc><lastmod>2026-11-19</lastmod></url><!-- Exercise Physiology, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8683</loc><lastmod>2026-11-19</lastmod></url><!-- Exercise Physiology Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8872</loc><lastmod>2026-11-19</lastmod></url><!-- Geography, Environmental Planning and Conservation Concentration, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8873</loc><lastmod>2026-11-19</lastmod></url><!-- Geography, Environmental Sustainability and Climate Resilience Concentration, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8875</loc><lastmod>2026-11-19</lastmod></url><!-- Geography, Geography for Educators Concentration, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8874</loc><lastmod>2026-11-19</lastmod></url><!-- Geography, Sustainable Global Systems Concentration, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8685</loc><lastmod>2026-11-19</lastmod></url><!-- Geography Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8954</loc><lastmod>2026-11-19</lastmod></url><!-- Geographic Information Systems (GIS) Foundations, Undergraduate Certificate -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8665</loc><lastmod>2026-11-19</lastmod></url><!-- Earth Sciences, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8666</loc><lastmod>2026-11-19</lastmod></url><!-- Environmental Geosciences, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8664</loc><lastmod>2026-11-19</lastmod></url><!-- Geological Sciences, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8667</loc><lastmod>2026-11-19</lastmod></url><!-- Geological Sciences, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8663</loc><lastmod>2026-11-19</lastmod></url><!-- Geological Sciences Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8688</loc><lastmod>2026-11-19</lastmod></url><!-- Geophysics Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8765</loc><lastmod>2026-11-19</lastmod></url><!-- Spanish, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8901</loc><lastmod>2026-11-19</lastmod></url><!-- Spanish, Early Childhood Education Concentration, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8900</loc><lastmod>2026-11-19</lastmod></url><!-- Spanish, Elementary Education Concentration, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8786</loc><lastmod>2026-11-19</lastmod></url><!-- Spanish, Secondary Education Concentration, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8929</loc><lastmod>2026-11-19</lastmod></url><!-- Japanese Studies Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8746</loc><lastmod>2026-11-19</lastmod></url><!-- Portuguese Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8764</loc><lastmod>2026-11-19</lastmod></url><!-- Spanish Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8923</loc><lastmod>2026-11-19</lastmod></url><!-- Global Languages and Cultures, Undergraduate Certificate -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8880</loc><lastmod>2026-11-19</lastmod></url><!-- Health Science, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8881</loc><lastmod>2026-11-19</lastmod></url><!-- Health Science, Pre-Athletic Training Concentration, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8882</loc><lastmod>2026-11-19</lastmod></url><!-- Health Science, Pre-Occupational Therapy Concentration, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8883</loc><lastmod>2026-11-19</lastmod></url><!-- Health Science, Pre-Physical Therapy Concentration, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8695</loc><lastmod>2026-11-19</lastmod></url><!-- Health Studies, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8852</loc><lastmod>2026-11-19</lastmod></url><!-- Public Health, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8692</loc><lastmod>2026-11-19</lastmod></url><!-- Health Promotion Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8784</loc><lastmod>2026-11-19</lastmod></url><!-- Nutrition Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8698</loc><lastmod>2026-11-19</lastmod></url><!-- History, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8697</loc><lastmod>2026-11-19</lastmod></url><!-- History Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8860</loc><lastmod>2026-11-19</lastmod></url><!-- African American Studies Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8606</loc><lastmod>2026-11-19</lastmod></url><!-- African Studies Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8878</loc><lastmod>2026-11-19</lastmod></url><!-- Audio Production Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8607</loc><lastmod>2026-11-19</lastmod></url><!-- American Studies Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8619</loc><lastmod>2026-11-19</lastmod></url><!-- Asian Studies Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8947</loc><lastmod>2026-11-19</lastmod></url><!-- Bioethics Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8627</loc><lastmod>2026-11-19</lastmod></url><!-- Canadian Studies Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8902</loc><lastmod>2026-11-19</lastmod></url><!-- Cape Verdean Studies Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8633</loc><lastmod>2026-11-19</lastmod></url><!-- Civic Education and Community Leadership Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8787</loc><lastmod>2026-11-19</lastmod></url><!-- Classical Studies Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8684</loc><lastmod>2026-11-19</lastmod></url><!-- Film Studies Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=9117</loc><lastmod>2026-11-19</lastmod></url><!-- Geospatial Science Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8950</loc><lastmod>2026-11-19</lastmod></url><!-- Global Migration Studies Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8853</loc><lastmod>2026-11-19</lastmod></url><!-- Global Religious Studies Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8694</loc><lastmod>2026-11-19</lastmod></url><!-- Health Resources Management Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8751</loc><lastmod>2026-11-19</lastmod></url><!-- Integrated Communication Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8820</loc><lastmod>2026-11-19</lastmod></url><!-- Irish Studies Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8702</loc><lastmod>2026-11-19</lastmod></url><!-- Latin American, Caribbean and Latinx Studies Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8689</loc><lastmod>2026-11-19</lastmod></url><!-- LGBTQ Studies Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8810</loc><lastmod>2026-11-19</lastmod></url><!-- Literacy Studies Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8712</loc><lastmod>2026-11-19</lastmod></url><!-- Middle East and North Africa Studies Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8682</loc><lastmod>2026-11-19</lastmod></url><!-- Native American and Indigenous Studies Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8832</loc><lastmod>2026-11-19</lastmod></url><!-- Philosophy, Politics and Economics Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8942</loc><lastmod>2026-11-19</lastmod></url><!-- Social Justice Studies Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8811</loc><lastmod>2026-11-19</lastmod></url><!-- Social Studies Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8809</loc><lastmod>2026-11-19</lastmod></url><!-- Sustainability Innovation and Outreach Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8877</loc><lastmod>2026-11-19</lastmod></url><!-- Urban Studies and Planning Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8780</loc><lastmod>2026-11-19</lastmod></url><!-- Women’s, Gender and Sexuality Studies Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8916</loc><lastmod>2026-11-19</lastmod></url><!-- World Music Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8704</loc><lastmod>2026-11-19</lastmod></url><!-- Management, General Management Concentration, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8705</loc><lastmod>2026-11-19</lastmod></url><!-- Management, Global Management Concentration, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8854</loc><lastmod>2026-11-19</lastmod></url><!-- Management, Human Resources Management Concentration, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8706</loc><lastmod>2026-11-19</lastmod></url><!-- Management, Information Systems Management Concentration, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8708</loc><lastmod>2026-11-19</lastmod></url><!-- Management, Operations and Supply Chain Management Concentration, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8707</loc><lastmod>2026-11-19</lastmod></url><!-- Marketing, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8703</loc><lastmod>2026-11-19</lastmod></url><!-- Management Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8917</loc><lastmod>2026-11-19</lastmod></url><!-- Marketing Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8710</loc><lastmod>2026-11-19</lastmod></url><!-- Mathematics, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8813</loc><lastmod>2026-11-19</lastmod></url><!-- Mathematics, Pure Mathematics Concentration, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8814</loc><lastmod>2026-11-19</lastmod></url><!-- Mathematics, Statistics Concentration, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8709</loc><lastmod>2026-11-19</lastmod></url><!-- Mathematics Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8831</loc><lastmod>2026-11-19</lastmod></url><!-- Statistics Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8948</loc><lastmod>2026-11-19</lastmod></url><!-- Data Analytics, Undergraduate Certificate -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8714</loc><lastmod>2026-11-19</lastmod></url><!-- Music, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8840</loc><lastmod>2026-11-19</lastmod></url><!-- Music, Classical Performance Concentration, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8716</loc><lastmod>2026-11-19</lastmod></url><!-- Music Education, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8841</loc><lastmod>2026-11-19</lastmod></url><!-- Music, Jazz Studies Concentration, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8876</loc><lastmod>2026-11-19</lastmod></url><!-- Music, Pre-Music Therapy Concentration, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8713</loc><lastmod>2026-11-19</lastmod></url><!-- Music Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8719</loc><lastmod>2026-11-19</lastmod></url><!-- Philosophy, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8823</loc><lastmod>2026-11-19</lastmod></url><!-- Philosophy, Analytic Philosophy Concentration, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8718</loc><lastmod>2026-11-19</lastmod></url><!-- Philosophy, Applied Ethics Concentration, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8822</loc><lastmod>2026-11-19</lastmod></url><!-- Philosophy, History of Philosophy Concentration, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8922</loc><lastmod>2026-11-19</lastmod></url><!-- Philosophy, Science, Technology and Philosophy Concentration, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8824</loc><lastmod>2026-11-19</lastmod></url><!-- Philosophy, Social and Political Philosophy Concentration, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8717</loc><lastmod>2026-11-19</lastmod></url><!-- Philosophy Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8723</loc><lastmod>2026-11-19</lastmod></url><!-- Physical Education, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8728</loc><lastmod>2026-11-19</lastmod></url><!-- Physical Education, Athletic Performance and Health Fitness Concentration, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8727</loc><lastmod>2026-11-19</lastmod></url><!-- Physical Education, Motor Development Therapy/Adapted Physical Education Concentration, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8729</loc><lastmod>2026-11-19</lastmod></url><!-- Physical Education, Recreation Concentration, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8732</loc><lastmod>2026-11-19</lastmod></url><!-- Physical Education, Teacher Licensure (PreK-8) Concentration, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8731</loc><lastmod>2026-11-19</lastmod></url><!-- Physical Education, Teacher Licensure (5-12) Concentration, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8940</loc><lastmod>2026-11-19</lastmod></url><!-- Adapted Physical Education/Activity Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8634</loc><lastmod>2026-11-19</lastmod></url><!-- Coaching Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8919</loc><lastmod>2026-11-19</lastmod></url><!-- Professional Tennis Management Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8754</loc><lastmod>2026-11-19</lastmod></url><!-- Recreation Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8894</loc><lastmod>2026-11-19</lastmod></url><!-- Photonics and Optical Engineering, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8735</loc><lastmod>2026-11-19</lastmod></url><!-- Physics, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8737</loc><lastmod>2026-11-19</lastmod></url><!-- Physics, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8839</loc><lastmod>2026-11-19</lastmod></url><!-- Physics, Applied Physics Concentration, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8837</loc><lastmod>2026-11-19</lastmod></url><!-- Physics, Astrophysics Concentration, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8838</loc><lastmod>2026-11-19</lastmod></url><!-- Physics, Optics Concentration, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8895</loc><lastmod>2026-11-19</lastmod></url><!-- Physics, Secondary Education Concentration, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8896</loc><lastmod>2026-11-19</lastmod></url><!-- Physics, Secondary Education Concentration, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8884</loc><lastmod>2026-11-19</lastmod></url><!-- Photonics and Optical Engineering Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8734</loc><lastmod>2026-11-19</lastmod></url><!-- Physics Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8740</loc><lastmod>2026-11-19</lastmod></url><!-- Political Science, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8739</loc><lastmod>2026-11-19</lastmod></url><!-- Political Science, American Politics and Public Policy Concentration, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8742</loc><lastmod>2026-11-19</lastmod></url><!-- Political Science, International Affairs Concentration, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8743</loc><lastmod>2026-11-19</lastmod></url><!-- Political Science, Legal Studies Concentration, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8745</loc><lastmod>2026-11-19</lastmod></url><!-- Political Science, Public Administration Concentration, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8738</loc><lastmod>2026-11-19</lastmod></url><!-- Political Science Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8749</loc><lastmod>2026-11-19</lastmod></url><!-- Psychology, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8748</loc><lastmod>2026-11-19</lastmod></url><!-- Psychology Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8856</loc><lastmod>2026-11-19</lastmod></url><!-- Secondary Education, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8757</loc><lastmod>2026-11-19</lastmod></url><!-- Social Work, BS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8756</loc><lastmod>2026-11-19</lastmod></url><!-- Social Welfare Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8760</loc><lastmod>2026-11-19</lastmod></url><!-- Sociology, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8762</loc><lastmod>2026-11-19</lastmod></url><!-- Sociology, Education Concentration, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8763</loc><lastmod>2026-11-19</lastmod></url><!-- Sociology, Global Studies and Social Justice Concentration, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=9121</loc><lastmod>2026-11-19</lastmod></url><!-- Sociology, Sociology of Education as a Second Major Concentration, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8761</loc><lastmod>2026-11-19</lastmod></url><!-- Sociology, Urban Sociology Concentration, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8759</loc><lastmod>2026-11-19</lastmod></url><!-- Sociology Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=9113</loc><lastmod>2026-11-19</lastmod></url><!-- Special Education, Teacher of Students with Moderate Disabilities (PreK-2) Concentration, BSE -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8817</loc><lastmod>2026-11-19</lastmod></url><!-- Special Education, Teacher of Students with Moderate Disabilities (PreK-8) Concentration, BSE -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8771</loc><lastmod>2026-11-19</lastmod></url><!-- Special Education, Teacher of Students with Moderate Disabilities (Grades 5-12) Concentration, BSE -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=9114</loc><lastmod>2026-11-19</lastmod></url><!-- Special Education, Teacher of Students with Severe Disabilities (PreK-2) Concentration, BSE -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8775</loc><lastmod>2026-11-19</lastmod></url><!-- Special Education, Teacher of Students with Severe Disabilities (All Levels) Concentration, BSE -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8768</loc><lastmod>2026-11-19</lastmod></url><!-- Special Education, Inclusive Practices in Special Education Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8769</loc><lastmod>2026-11-19</lastmod></url><!-- Special Education, Professional Practices in Special Education Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8898</loc><lastmod>2026-11-19</lastmod></url><!-- Youth Services, Undergraduate Certificate -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8879</loc><lastmod>2026-11-19</lastmod></url><!-- Teaching English to Speakers of Other Languages (TESOL) Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8864</loc><lastmod>2026-11-19</lastmod></url><!-- Teaching English to Speakers of Other Languages (TESOL), Undergraduate Certificate -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8639</loc><lastmod>2026-11-19</lastmod></url><!-- Theatre Arts, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8640</loc><lastmod>2026-11-19</lastmod></url><!-- Theatre Education, BA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8778</loc><lastmod>2026-11-19</lastmod></url><!-- Theatre Arts Minor -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8826</loc><lastmod>2026-11-19</lastmod></url><!-- Accounting, Graduate Certificate -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8857</loc><lastmod>2026-11-19</lastmod></url><!-- Applied Anthropology, Graduate Certificate -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8946</loc><lastmod>2026-11-19</lastmod></url><!-- Applied Behavior Analysis (ABA), Graduate Certificate -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8886</loc><lastmod>2026-11-19</lastmod></url><!-- Autism Endorsement, Graduate Certificate -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8868</loc><lastmod>2026-11-19</lastmod></url><!-- Bilingual Education, Graduate Certificate -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8859</loc><lastmod>2026-11-19</lastmod></url><!-- Business Foundations (Pre-MBA), Graduate Certificate -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8891</loc><lastmod>2026-11-19</lastmod></url><!-- Cybercriminology and Cybersecurity, Graduate Certificate -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=9122</loc><lastmod>2026-11-19</lastmod></url><!-- Digital Literacy and Computer Science PreK-6 Licensing Pathway, Graduate Certificate -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8827</loc><lastmod>2026-11-19</lastmod></url><!-- Finance, Graduate Certificate -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8941</loc><lastmod>2026-11-19</lastmod></url><!-- Geographic Information System (GIS) Foundations, Graduate Certificate -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8909</loc><lastmod>2026-11-19</lastmod></url><!-- Higher Education Administration Online, Graduate Certificate -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8892</loc><lastmod>2026-11-19</lastmod></url><!-- Online Course Design, Graduate Certificate -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8903</loc><lastmod>2026-11-19</lastmod></url><!-- Restorative and Transformative Justice, Graduate Certificate -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8836</loc><lastmod>2026-11-19</lastmod></url><!-- Science, Technology, Engineering and Mathematics (STEM), Graduate Certificate -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8924</loc><lastmod>2026-11-19</lastmod></url><!-- Social Emotional Learning (SEL), Graduate Certificate -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8931</loc><lastmod>2026-11-19</lastmod></url><!-- Supporting All Learners Using Instructional Technology, Graduate Certificate -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8777</loc><lastmod>2026-11-19</lastmod></url><!-- Teaching English to Speakers of Other Languages (TESOL), Graduate Certificate -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8858</loc><lastmod>2026-11-19</lastmod></url><!-- Transition Specialist Endorsement, Graduate Certificate -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8904</loc><lastmod>2026-11-19</lastmod></url><!-- Trauma and Victim Studies, Graduate Certificate -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8662</loc><lastmod>2026-11-19</lastmod></url><!-- Early Childhood Education, (PreK-2) (Initial Licensure), Postbaccalaureate Licensure -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8796</loc><lastmod>2026-11-19</lastmod></url><!-- Educational Leadership, Principal/Assistant Principal (Initial Licensure), Postbaccalaureate Licensure -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8797</loc><lastmod>2026-11-19</lastmod></url><!-- Educational Leadership, School Business Administrator (Initial Licensure), Postbaccalaureate Licensure -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8798</loc><lastmod>2026-11-19</lastmod></url><!-- Educational Leadership, Supervisor/Director (Initial Licensure), Postbaccalaureate Licensure -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8672</loc><lastmod>2026-11-19</lastmod></url><!-- Elementary Education (Initial Licensure), Postbaccalaureate Licensure -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8700</loc><lastmod>2026-11-19</lastmod></url><!-- Instructional Technology Specialist (All Levels) (Initial Licensure), Postbaccalaureate Licensure -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8720</loc><lastmod>2026-11-19</lastmod></url><!-- Physical Education (PreK-8) (Initial Licensure), Postbaccalaureate Licensure -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8834</loc><lastmod>2026-11-19</lastmod></url><!-- Physical Education (5-12) (Initial Licensure), Postbaccalaureate Licensure -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8755</loc><lastmod>2026-11-19</lastmod></url><!-- Secondary Education, Postbaccalaureate Licensure (APB, PB) -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8869</loc><lastmod>2026-11-19</lastmod></url><!-- Health Professions and Pre-Medical Sciences Postbaccalaureate Program -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8750</loc><lastmod>2026-11-19</lastmod></url><!-- Clinical Psychology, MA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8679</loc><lastmod>2026-11-19</lastmod></url><!-- English, MA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8848</loc><lastmod>2026-11-19</lastmod></url><!-- English, Composition and Rhetoric Concentration, MA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8845</loc><lastmod>2026-11-19</lastmod></url><!-- English, Creative Writing Concentration, MA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8847</loc><lastmod>2026-11-19</lastmod></url><!-- English, Linguistics Concentration, MA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8846</loc><lastmod>2026-11-19</lastmod></url><!-- English, Literature and Film Concentration, MA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8733</loc><lastmod>2026-11-19</lastmod></url><!-- Physical Sciences, MA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8911</loc><lastmod>2026-11-19</lastmod></url><!-- Public Relations, MA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8680</loc><lastmod>2026-11-19</lastmod></url><!-- English, MAT -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8699</loc><lastmod>2026-11-19</lastmod></url><!-- History, MAT -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8711</loc><lastmod>2026-11-19</lastmod></url><!-- Mathematics, MAT -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8715</loc><lastmod>2026-11-19</lastmod></url><!-- Music, MAT -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8790</loc><lastmod>2026-11-19</lastmod></url><!-- Teaching English to Speakers of Other Languages (TESOL) (Initial Licensure), MAT -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8791</loc><lastmod>2026-11-19</lastmod></url><!-- Teaching English to Speakers of Other Languages (TESOL) (Non-Licensure), MAT -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8651</loc><lastmod>2026-11-19</lastmod></url><!-- Visual Arts, MAT -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8782</loc><lastmod>2026-11-19</lastmod></url><!-- Business Administration, MBA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8645</loc><lastmod>2026-11-19</lastmod></url><!-- Counseling, Mental Health Counseling Concentration, MEd -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8647</loc><lastmod>2026-11-19</lastmod></url><!-- Counseling, Mental Health Counseling, Dual License Concentration, MEd -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=9120</loc><lastmod>2026-11-19</lastmod></url><!-- Counseling, School Counseling (PreK-12), MEd -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8650</loc><lastmod>2026-11-19</lastmod></url><!-- Counseling, Student Affairs Counseling Concentration, MEd -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8949</loc><lastmod>2026-11-19</lastmod></url><!-- Early Childhood Education (Initial Licensure), MEd -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8659</loc><lastmod>2026-11-19</lastmod></url><!-- Early Childhood Education (Non-Licensure), MEd -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8660</loc><lastmod>2026-11-19</lastmod></url><!-- Early Childhood Education (Professional Licensure), MEd -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8871</loc><lastmod>2026-11-19</lastmod></url><!-- Early Childhood Education (Professional Licensure), Applications of Technology in Elementary Classroom Concentration, MEd -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8870</loc><lastmod>2026-11-19</lastmod></url><!-- Early Childhood Education (Professional Licensure), STEM Education Concentration, MEd -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8804</loc><lastmod>2026-11-19</lastmod></url><!-- Educational Leadership (Non-Licensure), MEd -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8893</loc><lastmod>2026-11-19</lastmod></url><!-- Educational Leadership, Higher Education Administration Concentration, MEd -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8805</loc><lastmod>2026-11-19</lastmod></url><!-- Educational Leadership, Principal/Assistant Principal (Initial Licensure), MEd -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8806</loc><lastmod>2026-11-19</lastmod></url><!-- Educational Leadership, School Business Administrator (Initial Licensure), MEd -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8908</loc><lastmod>2026-11-19</lastmod></url><!-- Educational Leadership, Special Education Administrator (Initial Licensure), MEd -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8807</loc><lastmod>2026-11-19</lastmod></url><!-- Educational Leadership, Supervisor/Director (Initial Licensure), MEd -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8671</loc><lastmod>2026-11-19</lastmod></url><!-- Elementary Education (Initial Licensure), MEd -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8674</loc><lastmod>2026-11-19</lastmod></url><!-- Elementary Education (Professional Licensure), MEd -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8673</loc><lastmod>2026-11-19</lastmod></url><!-- Elementary Education (Non-Licensure), MEd -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8862</loc><lastmod>2026-11-19</lastmod></url><!-- Elementary Education (Professional Licensure), Applications of Technology in the Elementary Classroom Concentration, MEd -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8863</loc><lastmod>2026-11-19</lastmod></url><!-- Elementary Education (Professional Licensure), STEM Education Concentration, MEd -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8693</loc><lastmod>2026-11-19</lastmod></url><!-- Health Promotion, MEd -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8747</loc><lastmod>2026-11-19</lastmod></url><!-- PreK-12 Education (Non-Licensure), MEd -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8753</loc><lastmod>2026-11-19</lastmod></url><!-- Reading (Initial Licensure), MEd -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8937</loc><lastmod>2026-11-19</lastmod></url><!-- Reading (Initial Licensure), Special Education Teacher of Students with Moderate Disabilities (PreK-8 or 5-12) Concentration, MEd -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8938</loc><lastmod>2026-11-19</lastmod></url><!-- Reading (Initial Licensure), TESOL Concentration, MEd -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8843</loc><lastmod>2026-11-19</lastmod></url><!-- Reading, Language, Literacy and Culture Concentration, MEd -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8939</loc><lastmod>2026-11-19</lastmod></url><!-- Reading (Non-Licensure), MEd -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8945</loc><lastmod>2026-11-19</lastmod></url><!-- Special Education, Applied Behavior Analysis Concentration, MEd -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8766</loc><lastmod>2026-11-19</lastmod></url><!-- Special Education (Non-Licensure), MEd -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8952</loc><lastmod>2026-11-19</lastmod></url><!-- Special Education, Teacher of Students with Moderate Disabilities (PreK-2), (Initial Licensure), MEd -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8772</loc><lastmod>2026-11-19</lastmod></url><!-- Special Education, Teacher of Students with Moderate Disabilities (PreK-8), (Initial Licensure), MEd -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8818</loc><lastmod>2026-11-19</lastmod></url><!-- Special Education, Teacher of Students with Moderate Disabilities (Grades 5-12), (Initial Licensure), MEd -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8770</loc><lastmod>2026-11-19</lastmod></url><!-- Special Education, Teacher of Students with Moderate Disabilities (PreK-8 or 5-12) (Partial Fulfillment of Professional Licensure), MEd -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8773</loc><lastmod>2026-11-19</lastmod></url><!-- Special Education, Teacher of Students with Moderate Disabilities (PreK-8) (Initial Licensure) for Elementary and Early Childhood Teachers, MEd -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8774</loc><lastmod>2026-11-19</lastmod></url><!-- Special Education, Teacher of Students with Severe Disabilities (All Levels) (Initial Licensure), MEd -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8785</loc><lastmod>2026-11-19</lastmod></url><!-- Special Education, Teacher of Students with Severe Disabilities (All Levels) (Partial Fulfillment of Professional Licensure), MEd -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8953</loc><lastmod>2026-11-19</lastmod></url><!-- Special Education, Teacher of Students with Severe Disabilities (PreK-2), (Initial Licensure), MEd -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8744</loc><lastmod>2026-11-19</lastmod></url><!-- Public Administration, MPA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8741</loc><lastmod>2026-11-19</lastmod></url><!-- Public Administration, Civic and Nonprofit Leadership and Administration Concentration, MPA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8951</loc><lastmod>2026-11-19</lastmod></url><!-- Public Administration, Municipal Management Concentration, MPA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8844</loc><lastmod>2026-11-19</lastmod></url><!-- Athletic Training, MS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8910</loc><lastmod>2026-11-19</lastmod></url><!-- Biology, MS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8643</loc><lastmod>2026-11-19</lastmod></url><!-- Computer Science, MS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8656</loc><lastmod>2026-11-19</lastmod></url><!-- Criminal Justice, MS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8653</loc><lastmod>2026-11-19</lastmod></url><!-- Criminal Justice, Administration of Justice Concentration, MS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8655</loc><lastmod>2026-11-19</lastmod></url><!-- Criminal Justice, Crime and Corrections Concentration, MS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8907</loc><lastmod>2026-11-19</lastmod></url><!-- Criminal Justice, Restorative and Transformative Justice Concentration, MS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8906</loc><lastmod>2026-11-19</lastmod></url><!-- Criminal Justice, Trauma and Victim Studies Concentration, MS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8943</loc><lastmod>2026-11-19</lastmod></url><!-- Cybersecurity and Justice, MS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8912</loc><lastmod>2026-11-19</lastmod></url><!-- Mathematics, MS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8887</loc><lastmod>2026-11-19</lastmod></url><!-- Physical Education, Coaching Education Concentration, MS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8721</loc><lastmod>2026-11-19</lastmod></url><!-- Physical Education, Adapted Physical Education and Sport Concentration, MS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8722</loc><lastmod>2026-11-19</lastmod></url><!-- Physical Education, Applied Kinesiology Concentration, MS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8725</loc><lastmod>2026-11-19</lastmod></url><!-- Physical Education, Human Performance and Health Fitness Concentration, MS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8726</loc><lastmod>2026-11-19</lastmod></url><!-- Physical Education, Individualized Concentration, MS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8730</loc><lastmod>2026-11-19</lastmod></url><!-- Physical Education, Strength and Conditioning Concentration, MS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8815</loc><lastmod>2026-11-19</lastmod></url><!-- Physical Education, Teaching Games for Understanding Concentration, MS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8849</loc><lastmod>2026-11-19</lastmod></url><!-- Speech-Language Pathology, MS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8783</loc><lastmod>2026-11-19</lastmod></url><!-- Accountancy, MSA -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8758</loc><lastmod>2026-11-19</lastmod></url><!-- Social Work, MSW -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8905</loc><lastmod>2026-11-19</lastmod></url><!-- Counseling, School Adjustment Counseling, Postmaster’s Licensure -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=9118</loc><lastmod>2026-11-19</lastmod></url><!-- Counseling, School Counseling (Prek-12), Postmaster’s Licensure -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8799</loc><lastmod>2026-11-19</lastmod></url><!-- Educational Leadership, Principal/Assistant Principal (Initial Licensure), Postmaster’s Licensure -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8800</loc><lastmod>2026-11-19</lastmod></url><!-- Educational Leadership, School Business Administrator (Initial Licensure), Postmaster’s Licensure -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8801</loc><lastmod>2026-11-19</lastmod></url><!-- Educational Leadership, Special Education Administrator (Initial Licensure), Postmaster’s Licensure -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8802</loc><lastmod>2026-11-19</lastmod></url><!-- Educational Leadership, Superintendent/Assistant Superintendent (Initial Licensure), Postmaster’s Licensure -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8803</loc><lastmod>2026-11-19</lastmod></url><!-- Educational Leadership, Supervisor/Director (Initial Licensure), Postmaster’s Licensure -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8670</loc><lastmod>2026-11-19</lastmod></url><!-- Educational Leadership (Non-Licensure), EdS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8808</loc><lastmod>2026-11-19</lastmod></url><!-- Educational Leadership, Principal/Assistant Principal (Initial Licensure), EdS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8792</loc><lastmod>2026-11-19</lastmod></url><!-- Educational Leadership, School Business Administrator (Initial Licensure), EdS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8793</loc><lastmod>2026-11-19</lastmod></url><!-- Educational Leadership, Special Education Administrator (Initial Licensure), EdS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8794</loc><lastmod>2026-11-19</lastmod></url><!-- Educational Leadership, Superintendent/Assistant Superintendent (Initial Licensure), EdS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8795</loc><lastmod>2026-11-19</lastmod></url><!-- Educational Leadership, Supervisor/Director (Initial Licensure), EdS -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8752</loc><lastmod>2026-11-19</lastmod></url><!-- Reading, EdS - Licensure Track -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8925</loc><lastmod>2026-11-19</lastmod></url><!-- Reading, EdS - Non-Licensure Track -->
+  <url><loc>https://catalog.bridgew.edu/preview_program.php?catoid=22&amp;poid=8644</loc><lastmod>2026-11-19</lastmod></url><!-- Core Curriculum Requirements -->
 
   <!-- DELIBERATELY OMITTED: Catalog Archives 2013/2014 - 2024/2025
        (catoid=22, navoid=3080). Excluded by decision, not oversight. It is a
