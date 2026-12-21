@@ -709,4 +709,22 @@
 
   
 
+  <url>
+    <loc>https://careers.bridgew.edu/careerdesign/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://careers.bridgew.edu/channels/employer-internship-toolkit/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://careers.bridgew.edu/rights-and-responsibilities-for-job-seekers-employers-and-career-centers/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
 </urlset>
