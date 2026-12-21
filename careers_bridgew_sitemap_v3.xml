@@ -223,12 +223,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://careers.bridgew.edu/channels/life-sciences-biotechnology/</loc>
-    <lastmod>2026-03-23</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://careers.bridgew.edu/channels/public-administration-government-law/</loc>
     <lastmod>2026-03-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -256,12 +250,6 @@
   
   <url>
     <loc>https://careers.bridgew.edu/channels/sports/</loc>
-    <lastmod>2026-03-23</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://careers.bridgew.edu/channels/international-affairs-global-careers/</loc>
     <lastmod>2026-03-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
@@ -529,12 +517,6 @@
   </url>
   <url>
     <loc>https://careers.bridgew.edu/resources/job-search-for-educators/</loc>
-    <lastmod>2026-03-23</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://careers.bridgew.edu/resources/graduate-school-planning/</loc>
     <lastmod>2026-03-23</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
