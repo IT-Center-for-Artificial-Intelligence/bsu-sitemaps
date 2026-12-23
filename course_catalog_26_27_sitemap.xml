@@ -4,6 +4,7 @@
   Modern Campus / Acalog. catalog id (catoid) = 22 -> 2026-2027 catalog.
 
   Generated: 2026-07-28 (navigation pages). Updated: 2026-11-19 (program pages added).
+  Updated: 2026-12-23 (undergraduate and educator licensure policy pages added).
 
   ================================================================
   2026-11-19 UPDATE: PROGRAM PAGES ADDED
@@ -59,6 +60,8 @@
   <!-- Policies -->
   <url><loc>https://catalog.bridgew.edu/content.php?catoid=22&amp;navoid=3180</loc><lastmod>2026-07-28</lastmod></url><!-- Academic Policies and Procedures -->
   <url><loc>https://catalog.bridgew.edu/content.php?catoid=22&amp;navoid=3028</loc><lastmod>2026-07-28</lastmod></url><!-- Graduate Academic Policies and Procedures -->
+  <url><loc>https://catalog.bridgew.edu/content.php?catoid=22&amp;navoid=3023</loc><lastmod>2026-12-23</lastmod></url><!-- Undergraduate Academic Policies and Procedures -->
+  <url><loc>https://catalog.bridgew.edu/content.php?catoid=22&amp;navoid=3073</loc><lastmod>2026-12-23</lastmod></url><!-- Educator Preparation and Licensure Policies and Procedures -->
   <url><loc>https://catalog.bridgew.edu/content.php?catoid=22&amp;navoid=3170</loc><lastmod>2026-07-28</lastmod></url><!-- Compliance Policies of the University -->
 
   <!-- Money and admission -->
