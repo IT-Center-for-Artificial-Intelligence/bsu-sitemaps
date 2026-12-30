@@ -5,6 +5,7 @@
 
   Generated: 2026-07-28 (navigation pages). Updated: 2026-11-19 (program pages added).
   Updated: 2026-12-23 (undergraduate and educator licensure policy pages added).
+  Updated: 2026-12-30 (catalog Addenda pages added: Spring 2027 course changes, new and renamed programs).
 
   ================================================================
   2026-11-19 UPDATE: PROGRAM PAGES ADDED
@@ -63,6 +64,11 @@
   <url><loc>https://catalog.bridgew.edu/content.php?catoid=22&amp;navoid=3023</loc><lastmod>2026-12-23</lastmod></url><!-- Undergraduate Academic Policies and Procedures -->
   <url><loc>https://catalog.bridgew.edu/content.php?catoid=22&amp;navoid=3073</loc><lastmod>2026-12-23</lastmod></url><!-- Educator Preparation and Licensure Policies and Procedures -->
   <url><loc>https://catalog.bridgew.edu/content.php?catoid=22&amp;navoid=3170</loc><lastmod>2026-07-28</lastmod></url><!-- Compliance Policies of the University -->
+
+  <!-- Addenda (mid-year changes to the 2026-2027 catalog) -->
+  <url><loc>https://catalog.bridgew.edu/content.php?catoid=22&amp;navoid=3081</loc><lastmod>2026-12-30</lastmod></url><!-- Addenda to the 2026/2027 Catalog -->
+  <url><loc>https://catalog.bridgew.edu/content.php?catoid=22&amp;navoid=3072</loc><lastmod>2026-12-30</lastmod></url><!-- Course Changes Effective Spring 2027 -->
+  <url><loc>https://catalog.bridgew.edu/content.php?catoid=22&amp;navoid=3082</loc><lastmod>2026-12-30</lastmod></url><!-- New Programs and Renamed Programs, 2026/2027 -->
 
   <!-- Money and admission -->
   <url><loc>https://catalog.bridgew.edu/content.php?catoid=22&amp;navoid=3177</loc><lastmod>2026-07-28</lastmod></url><!-- Tuition and Fees -->
